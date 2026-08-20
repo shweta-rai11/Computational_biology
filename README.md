@@ -12,7 +12,7 @@ Computational_biology/
 │   ├── MeSH/          → PubMed literature search using MeSH terms
 │   ├── NCBI/           → Guide to choosing the right NCBI resource
 │   ├── PubMed/          → A full scientific report sourced from PubMed literature
-│   ├── PDB/             → (reserved for future Protein Data Bank exercises)
+│   ├── PDB/             → Orthologs/paralogs & comparative genomics concepts
 │   └── Uniprot/        → Protein entry lookups and annotation walkthroughs
 ├── LICENSE
 └── README.md
@@ -83,9 +83,18 @@ Computational_biology/
 
 This doubles as a template for how to structure a literature-based scientific report: Abstract → Introduction → Structure/Mechanism → Clinical Significance → References, all traceable back to PubMed-indexed sources.
 
-### Databases/PDB — reserved
+### Databases/PDB — orthologs, paralogs, and comparative genomics concepts
 
-Empty for now; intended for future exercises using the [RCSB Protein Data Bank](https://www.rcsb.org/) (structure retrieval, PDB file interpretation, visualizing structures in tools like PyMOL/ChimeraX).
+**Task_6.docx** covers the distinction between **orthologs** and **paralogs**, using PubMed and the NCBI Books section as sources:
+- **Orthologs** — genes in different species that diverged after a *speciation* event (they descend from the same ancestral gene, split when the species split).
+- **Paralogs** — genes that diverged after a *gene duplication* event within the same lineage.
+- **Homologs** — the umbrella term covering both; any genes sharing common ancestry.
+
+The task walks through the classic example: an ancestral gene duplicates into `Gene 1a` and `Gene 1b`, then the ancestral species splits into two species. `Gene 1a` in species one and `Gene 1a` in species two are orthologs of each other; `Gene 1a` and `Gene 1b` (whether in the same or different species) are paralogs.
+
+**How to use this yourself:** this distinction matters whenever you're inferring gene function by similarity — orthologs are far more likely to retain the same function across species (useful for model-organism studies), while paralogs often diverge in function after duplication. NCBI's [BLAST evolution workshop materials](https://www.nlm.nih.gov/ncbi/workshops/2023-08_BLAST_evol/ortho_para.html) and the [NCBI Books](https://www.ncbi.nlm.nih.gov/books/) section are good starting points for background reading before running a BLAST comparison across species.
+
+Future exercises using the [RCSB Protein Data Bank](https://www.rcsb.org/) itself (structure retrieval, PDB file interpretation, visualizing structures in PyMOL/ChimeraX) may also land in this folder.
 
 ## Quick-reference: which database do I need?
 
