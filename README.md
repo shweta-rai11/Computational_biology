@@ -18,7 +18,7 @@ Computational_biology/
 └── README.md
 ```
 
-### Databases/MeSH — PubMed literature search with MeSH terms
+### Databases/MeSH - PubMed literature search with MeSH terms
 
 **What MeSH is:** MeSH (Medical Subject Headings) is the National Library of Medicine's controlled vocabulary used to index articles in PubMed/MEDLINE. Searching with MeSH terms (instead of free text) captures every article indexed under a concept, regardless of the exact wording the authors used.
 
@@ -36,7 +36,7 @@ Computational_biology/
 4. Use `[Majr]` to restrict to articles where the term is a *major topic*, and `[Majr:NoExp]` to prevent automatic inclusion of narrower/child terms ("explosion").
 5. Read the result count as a sanity check — a sudden drop from thousands to a handful of papers usually means you've over-restricted the query.
 
-### Databases/NCBI — Choosing the right NCBI resource
+### Databases/NCBI - Choosing the right NCBI resource
 
 **NCBI_Resource_Selection_Guide.docx** is a purpose-first reference guide to the NCBI ecosystem, since NCBI hosts dozens of overlapping-sounding databases and the hard part is knowing which one to open. It organizes resources by the question you're trying to answer, for example:
 
