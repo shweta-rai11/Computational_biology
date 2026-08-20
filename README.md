@@ -1,4 +1,4 @@
-# Computational Biology — Database Practice & Notes
+# Computational Biology - Database Practice & Notes
 
 This repository is a working collection of hands-on exercises, guides, and reports built around the major public **bioinformatics and biomedical databases**. It exists as a learning and reference archive: each task walks through *how* to search a specific database, *what* the fields returned actually mean, and *why* one entry is the correct answer over another (e.g. reviewed vs. unreviewed UniProt entries, or MeSH-restricted PubMed queries).
 
@@ -51,7 +51,7 @@ Computational_biology/
 
 **How to use this yourself:** when starting any NCBI search, first ask "what kind of object am I looking for — a sequence, a gene record, an assembly, a paper, a variant?" — then use the guide's table to jump directly to the matching resource instead of trial-and-error searching through NCBI's homepage.
 
-### Databases/Uniprot — Protein entry lookups
+### Databases/Uniprot - Protein entry lookups
 
 [UniProt](https://www.uniprot.org/) is the primary reference for protein sequence and functional annotation. **Reviewed (Swiss-Prot)** entries are manually curated and expert-verified; **unreviewed (TrEMBL)** entries are computationally annotated and not yet checked — always prefer a reviewed entry when one exists.
 
